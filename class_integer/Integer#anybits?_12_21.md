@@ -4,5 +4,9 @@ anybits?(mask) -> bool
 指定したビットのうち1つでも1になっているかを判定するメソッド。
 
 ```rb
+number = 0b1011
 
+p number.anybits?(0b0001) #=> true
+p number.anybits?(0b0100) #=> false
+p number.anybits?(0b1011) #=> true
 ```
